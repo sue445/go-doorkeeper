@@ -1,5 +1,12 @@
 ## Unreleased
-[full changelog](http://github.com/sue445/go-doorkeeper/compare/v0.1.13...master)
+[full changelog](http://github.com/sue445/go-doorkeeper/compare/v0.1.14...master)
+
+## [v0.1.14](https://github.com/sue445/go-doorkeeper/releases/tag/v0.1.14)
+[full changelog](http://github.com/sue445/go-doorkeeper/compare/v0.1.13...v0.1.14)
+
+* [CVE-2026-56852] Bump golang.org/x/text from 0.32.0 to 0.39.0
+  * https://github.com/sue445/go-doorkeeper/pull/153
+* Update dependencies
 
 ## [v0.1.13](https://github.com/sue445/go-doorkeeper/releases/tag/v0.1.13)
 [full changelog](http://github.com/sue445/go-doorkeeper/compare/v0.1.12...v0.1.13)
